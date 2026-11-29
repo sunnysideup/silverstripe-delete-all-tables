@@ -7,7 +7,7 @@ There are two tasks here:
 
 ## Usage
 
-- Visit `/dev/tasks/DeleteAllTablesTask` in a dev environment to drop every table.
-- Run `vendor/bin/sake dev/tasks/DeleteAllVersionedDataTask` to remove historic versions only.
+- Run `vendor/bin/sake delete-all-tables` (CLI only) to drop every table.
+- Run `vendor/bin/sake delete-all-versioned-data` to remove historic versions only.
 
 Always back up your database before running either task.
