@@ -8,11 +8,19 @@
 [![License](https://poser.pugx.org/sunnysideup/delete-all-tables/license)](https://packagist.org/packages/sunnysideup/delete-all-tables)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/delete-all-tables/d/monthly)](https://packagist.org/packages/sunnysideup/delete-all-tables)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/delete-all-tables/classes.xhtml)
+There are two tasks here:
+
+- delete all tables (nukes your entire project!)
+- delete all older versions (great for a spring-clean)
+
+### Usage
+
+- Run `vendor/bin/sake delete-all-tables` (CLI only) to drop every table.
+- Run `vendor/bin/sake delete-all-versioned-data` to remove historic versions only.
+
+Always back up your database before running either task.
 
 ## Requirements
 
